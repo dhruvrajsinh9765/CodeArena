@@ -1,0 +1,68 @@
+HELP.md
+
+### Spring Boot
+
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### Maven Wrapper
+
+.mvn/wrapper/maven-wrapper.jar
+
+### IDE
+
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+.springBeans
+.sts4-cache
+.apt_generated
+
+### IntelliJ
+
+*.iws
+*.iml
+*.ipr
+
+### NetBeans
+
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### OS Files
+
+.DS_Store
+Thumbs.db
+
+### Logs
+
+*.log
+
+### Environment Files
+
+.env
+.env.*
+application-local.properties
+
+### Java
+
+*.class
+
+### Misc
+
+out/
+
+### Crash Logs
+
+hs_err_pid*
+replay_pid*
